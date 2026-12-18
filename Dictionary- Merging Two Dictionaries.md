@@ -25,3 +25,4 @@ print(merge(dict1, dict2))
 ![Output](Dictionary-Merging%20Two%20Dictionaries.png)
 
 ## Result
+Thus the program is successfully executed.

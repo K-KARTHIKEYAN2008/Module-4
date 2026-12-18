@@ -43,4 +43,4 @@ print("Sorted by values:", sorted_by_values)
 ![Output](Dictionary-Sort%20a%20Dictionary%20by%20Keys%20and%20Values.png)
 
 ## Result
-
+Thus the program is successfully executed.

@@ -26,3 +26,4 @@ print("Number of lines not starting with 'T':", count)
 ![Output](File%20Handling-Count%20Lines%20Not%20Starting%20with%20%27T%27.png)
 
 ## Result
+Thus the program is successfully executed.

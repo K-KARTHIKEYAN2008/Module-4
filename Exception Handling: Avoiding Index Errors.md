@@ -23,3 +23,4 @@ except IndexError:
 ![Output](Exception%20Handling-Avoiding%20Index%20Errors.png)
 
 ## Result
+Thus the program is successfully executed.
